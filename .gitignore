@@ -1,0 +1,17 @@
+# Visual Studio and user-specific settings
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build and test artifacts
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.binlog
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
